@@ -6,23 +6,36 @@
 
 This system is intended to trigger a thermal-runaway event in lithium-based batteries for investigation of early detection and mitigation. The current research focus is the use of MOS gas sensors to detect trace hydrogen (H₂) as an early indicator.
 
-**Project status:** [Prototype / In development / Complete]
-**Maintainer(s):** [Name or team]
-**Last updated:** [YYYY-MM-DD]
+**Project status:** [Prototyping]
+**Maintainer(s):** [Longie and SS-lab]
+**Last updated:** [2026-12-25]
 
 ## Objectives and scope
 
-- **Objective:** [What the system is designed to investigate or demonstrate]
-- **In scope:** [Functions and components covered by this project]
-- **Out of scope:** [Known exclusions]
+- **Objective:** In order to mitigate the thermal runaway event, we need to induce it first to see its limits. This purpose is what birthed this system, which is for stressing lipo battery either electrically or thermally. In theory, after a few tries, the system will be able to controllably stresses a lipo battery right on the verge of total melt-down.  
+- **In scope:** This project is open sourced, and all design and codes will be in the archive folder for future Researchers, builders to upgrade. 
+
+
+<div align="center">
+  <img src=".github/archive/data/PCB-3D.png" alt="PCB front" width="800"/>
+</div>
+<br>
+
+<div align="center">
+  <img src=".github/archive/data/PCB-3D-back.png" alt="PCB back" width="800"/>
+</div>
+<br>
 
 ## System description
 
-Describe the system's operation at a high level, including its inputs, outputs, and the role of each major component.
+The system take in 24V-5A for driving a modified buck charger and a silicone heat-pad bundled with a k-type thermal coupler. In essence, the electrical stressor is just a higher power battery charger without the typical BMS, which is replaced by a MCU for dynamically change the charging, over-charging, over-draining cyle and intense. Other functions are for driving venting fan, isolating valves and safety check. 
 
 ### Architecture
 
-[Add a diagram or summarize the main hardware and software components and how they interact.]
+<div align="center">
+  <img src=".github/archive/data/SysBD.png" alt="Battery stressor Block Diagram" width="800"/>
+</div>
+<br>
 
 ### Hardware
 
