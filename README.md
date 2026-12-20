@@ -17,12 +17,12 @@ This system is intended to trigger a thermal-runaway event in lithium-based batt
 
 
 <div align="center">
-  <img src=".github/archive/data/PCB-3D.png" alt="PCB front" width="800"/>
+  <img src="archive/data/PCB-3D.png" alt="PCB front" width="800"/>
 </div>
 <br>
 
 <div align="center">
-  <img src=".github/archive/data/PCB-3D-back.png" alt="PCB back" width="800"/>
+  <img src="archive/data/PCB-3D-back.png" alt="PCB back" width="800"/>
 </div>
 <br>
 
@@ -33,7 +33,7 @@ The system take in 24V-5A for driving a modified buck charger and a silicone hea
 ### Architecture
 
 <div align="center">
-  <img src=".github/archive/data/SysBD.png" alt="Battery stressor Block Diagram" width="800"/>
+  <img src="archive/data/SysBD.png" alt="Battery stressor Block Diagram" width="800"/>
 </div>
 <br>
 
