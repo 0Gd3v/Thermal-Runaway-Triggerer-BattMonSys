@@ -1,6 +1,6 @@
 # Thermal-Runaway-Triggerer-BattMonSys
 
-> **System description template:** Replace the bracketed prompts with project-specific information and remove any sections that do not apply.
+> **System description template:** 
 
 ## Overview
 
